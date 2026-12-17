@@ -1,6 +1,7 @@
 <!-- PROFILE HEADER -->
 
 <div align="center">
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1C,50:132C46,100:235477&height=210&section=header&text=Digamber%20Mehta&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20-%20Backend%20and%20Full%20Stack%20Engineering&descAlignY=60&descSize=17" alt="Digamber Mehta - Software Developer"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/digambermehta)
@@ -8,7 +9,7 @@
 
 </div>
 
-<!-- ABOUT -->
+<!-- ABOUT ME -->
 
 ## About Me
 
@@ -16,7 +17,7 @@ I'm a Software Developer and Computer Science undergraduate with hands-on experi
 
 My work spans **backend engineering, full stack development, real-time systems, cross-platform mobile applications and AI-powered automation**.
 
-Through independent client projects, I have worked on application architecture, payment infrastructure, concurrency management and performance optimization.
+Through independent client projects, I have gained practical experience in application architecture, payment infrastructure, concurrency management, asynchronous processing and performance optimization.
 
 - Building reliable, scalable and maintainable applications.
 - Interested in system design and distributed systems.
@@ -25,7 +26,7 @@ Through independent client projects, I have worked on application architecture, 
 
 ---
 
-<!-- TECHNOLOGY STACK -->
+<!-- TECHNICAL STACK -->
 
 ## Technical Stack
 
@@ -43,7 +44,7 @@ Through independent client projects, I have worked on application architecture, 
 
 </div>
 
-**Additional Technologies:** Socket.IO · WebSockets · REST APIs · Capacitor · CI/CD · Shell Scripting
+**Additional Technologies:** Socket.IO · WebSockets · REST APIs · BullMQ · Capacitor · Mapbox · CI/CD · Shell Scripting
 
 ---
 
@@ -56,14 +57,16 @@ Through independent client projects, I have worked on application architecture, 
 | Multi-Tenant Architecture | Database Query Optimization |
 | REST API Engineering | Redis Caching & Pub/Sub |
 | Role-Based Access Control | Concurrency Management |
-| Real-Time Communication | Transaction Consistency |
-| Event-Driven Workflows | Payment Idempotency |
+| Real-Time Communication | Request Deduplication |
+| Event-Driven Workflows | Transaction Consistency |
+| Background Job Processing | Payment Idempotency |
+| Asynchronous Processing | Optimistic UI Updates |
 
-**Other areas:** Cross-platform mobile development, AI integration, financial reconciliation and automation.
+**Additional areas:** Cross-platform mobile development, AI integration, financial reconciliation and workflow automation.
 
 ---
 
-<!-- PROJECT PORTFOLIO -->
+<!-- FEATURED PROJECTS -->
 
 ## Selected Work
 
@@ -74,19 +77,26 @@ Through independent client projects, I have worked on application architecture, 
 ![Client Project](https://img.shields.io/badge/Client_Project-238636?style=flat-square)
 ![Real Time](https://img.shields.io/badge/Real_Time_Systems-1F6FEB?style=flat-square)
 ![Mobile](https://img.shields.io/badge/Mobile_Applications-8957E5?style=flat-square)
+![Architecture](https://img.shields.io/badge/Multi_Tenant_Architecture-D97706?style=flat-square)
 
-Designed and developed a commerce and delivery ecosystem connecting customers, local businesses and delivery partners across South Africa.
+Designed and developed an end-to-end commerce and delivery ecosystem connecting customers, local businesses and delivery partners across South Africa.
+
+Built the ecosystem across customer and driver mobile applications, vendor dashboards and a centralized administration platform.
 
 **Engineering contributions:**
 
 - Architected a multi-tenant backend with role-based access control.
-- Implemented real-time driver assignment, location tracking and order updates.
-- Developed customer and driver applications for Android and iOS.
-- Built vendor dashboards and a centralized administration platform.
-- Integrated payment gateways, digital wallets and automated settlements.
-- Implemented push notifications using Firebase Cloud Messaging.
+- Implemented real-time driver assignment, location tracking and order updates using Socket.IO and Redis.
+- Developed cross-platform customer and driver applications for Android and iOS using React and Capacitor.
+- Built business dashboards and a centralized administration platform.
+- Integrated payment gateways, digital wallets, automated settlements and financial reconciliation.
+- Implemented event-driven push notifications using Firebase Cloud Messaging.
+- Developed background job processing workflows using BullMQ and Redis.
+- Optimized database queries, request deduplication, caching and API performance.
+- Implemented routing request optimization and optimistic UI updates.
+- Developed analytics dashboards for business operations and delivery management.
 
-**Engineering focus:** System architecture, real-time systems, payment infrastructure and mobile development.
+**Engineering focus:** System architecture, real-time systems, payment infrastructure, background processing, performance optimization and mobile development.
 
 [Visit Platform](https://www.store2door.co/)
 
@@ -98,6 +108,7 @@ Designed and developed a commerce and delivery ecosystem connecting customers, l
 
 ![Booking System](https://img.shields.io/badge/Booking_System-238636?style=flat-square)
 ![Concurrency](https://img.shields.io/badge/Concurrency-1F6FEB?style=flat-square)
+![Payments](https://img.shields.io/badge/Payment_Integration-8957E5?style=flat-square)
 
 Developed a reservation and management platform with a focus on booking consistency, payment reliability and backend performance.
 
@@ -107,8 +118,9 @@ Developed a reservation and management platform with a focus on booking consiste
 - Implemented transaction-based locking and real-time booking validation.
 - Engineered payment webhooks, retry handling and idempotent transaction updates.
 - Integrated Redis caching to improve availability checks and API responsiveness.
+- Focused on maintaining booking consistency under concurrent requests and failure scenarios.
 
-**Engineering focus:** Concurrent operations, database transactions and payment reliability.
+**Engineering focus:** Concurrent operations, database transactions, caching and payment reliability.
 
 [Visit Platform](https://8bitbar.com.au/)
 
@@ -120,13 +132,19 @@ Developed a reservation and management platform with a focus on booking consiste
 
 ![AI Automation](https://img.shields.io/badge/AI_Automation-8957E5?style=flat-square)
 ![Data Processing](https://img.shields.io/badge/Data_Processing-1F6FEB?style=flat-square)
+![Async](https://img.shields.io/badge/Asynchronous_Processing-238636?style=flat-square)
 
 Built an automation platform focused on high-throughput job processing and AI-assisted proposal generation.
 
-- Asynchronous job crawling and intelligent filtering.
-- Automated proposal generation workflows.
-- Subscription and credit-based access control.
-- Usage metering, rate limiting and batching.
+**Engineering contributions:**
+
+- Designed asynchronous job crawling and intelligent filtering workflows.
+- Implemented job deduplication and automated proposal generation.
+- Developed subscription and credit-based access control.
+- Implemented usage metering, rate limiting and batching.
+- Optimized processing efficiency through asynchronous execution.
+
+**Engineering focus:** Workflow automation, asynchronous processing, AI integration and access control.
 
 ---
 
@@ -139,27 +157,104 @@ Built an automation platform focused on high-throughput job processing and AI-as
 
 Developed an AI-assisted proposal generation platform with browser extension integration and customizable user workflows.
 
-- Personalized proposal generation.
-- Chrome extension integration.
-- Multi-profile and template management.
-- API request batching and caching.
+**Engineering contributions:**
+
+- Developed personalized AI-driven proposal generation.
+- Integrated a Chrome extension for client-side proposal triggering.
+- Designed multi-profile management and customizable templates.
+- Implemented API request batching and caching strategies.
+
+**Engineering focus:** AI integration, browser extensions, API optimization and workflow automation.
 
 ---
 
-<!-- ENGINEERING HIGHLIGHTS -->
+<!-- ENGINEERING BENCHMARKS -->
 
-## Engineering Highlights
+## Store2Door — Engineering Highlights
 
 <div align="center">
 
-| 5,000+ | 400+ | 99% |
-| :---: | :---: | :---: |
-| Jobs processed daily | Daily reservations handled | Reduction in double-booking conflicts |
-| AutoBidBot | 8BitBar | 8BitBar |
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h2>99%</h2>
+    </td>
+    <td align="center" width="33%">
+      <h2>83.3%</h2>
+    </td>
+    <td align="center" width="33%">
+      <h2>50%</h2>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      Fewer redundant search executions
+    </td>
+    <td align="center">
+      Fewer Mapbox routing requests
+    </td>
+    <td align="center">
+      Fewer cart update requests
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      Request Deduplication
+    </td>
+    <td align="center">
+      Real-Time Delivery Tracking
+    </td>
+    <td align="center">
+      Optimistic UI Updates
+    </td>
+  </tr>
+</table>
+
+</div>
+
+*Results measured in controlled local benchmarks, comparing baseline behavior against optimized implementations.*
+
+### Benchmark Methodology
+
+| Engineering optimization | Baseline | Optimized | Reduction |
+| :--- | ---: | ---: | ---: |
+| 100 simultaneous identical searches | 100 executions | 1 execution | **99%** |
+| 60 consecutive on-route location updates | 60 routing requests | 10 requests | **83.3%** |
+| Four rapid cart interactions | 4 API calls | 2 API calls | **50%** |
+| Four overlapping address reads and quick revisits | 4 API calls | 1 API call | **75%** |
+
+These benchmarks demonstrate reductions in redundant execution and network requests under specific test scenarios, rather than production-wide performance measurements.
+
+### Architecture Highlights
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="25%"><h2>7</h2></td>
+    <td align="center" width="25%"><h2>4</h2></td>
+    <td align="center" width="25%"><h2>2</h2></td>
+    <td align="center" width="25%"><h2>3</h2></td>
+  </tr>
+  <tr>
+    <td align="center">User Roles</td>
+    <td align="center">Business Dashboards</td>
+    <td align="center">Cross-Platform Mobile Apps</td>
+    <td align="center">Background Job Queues</td>
+  </tr>
+  <tr>
+    <td align="center">RBAC</td>
+    <td align="center">Admin, Store, BDR & Organization</td>
+    <td align="center">Android & iOS</td>
+    <td align="center">BullMQ & Redis</td>
+  </tr>
+</table>
 
 </div>
 
 ---
+
+<!-- LEARNING -->
 
 ## Currently Exploring
 
@@ -171,11 +266,15 @@ Developed an AI-assisted proposal generation platform with browser extension int
 
 ---
 
+<!-- REPOSITORY INFORMATION -->
+
 ## About My Repositories
 
 My public repositories showcase selected projects, technical experiments and software development implementations.
 
 Commercial client projects and proprietary codebases are maintained privately to respect client confidentiality.
+
+Live applications and approved technical highlights are included to demonstrate my practical software engineering experience.
 
 ---
 
