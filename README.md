@@ -1,8 +1,7 @@
 <!-- PROFILE HEADER -->
 
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1C,50:132C46,100:235477&height=210&section=header&text=Digamber%20Mehta&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Backend%20%26%20Full%20Stack%20Engineering&descAlignY=60&descSize=17" alt="Digamber Mehta - Software Developer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1C,50:132C46,100:235477&height=210&section=header&text=Digamber%20Mehta&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20-%20Backend%20and%20Full%20Stack%20Engineering&descAlignY=60&descSize=17" alt="Digamber Mehta - Software Developer"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/digambermehta)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:digambermehta2603@gmail.com)
